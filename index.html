@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAGAR FOOTWEAR &amp; LUGGAGES — Jawahar Bazaar, Karur</title>
+  <meta name="description" content="Explore everyday comfort, sports shoes, formal &amp; casual footwear, sandals, kids footwear, and travel luggage at SAGAR FOOTWEAR &amp; LUGGAGES, Jawahar Bazaar, Karur, Tamil Nadu.">
+  <meta name="theme-color" content="#F7F5F0">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23171717'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23C6A15B'%3ES%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Architectural luxury sans, editorial serif, condensed display backdrop -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle Sample Catalogue Notice Bar -->
+  <div class="announcement-bar" role="region" aria-label="Showroom notice">
+    <div class="container announcement-inner">
+      <span>Jawahar Bazaar, Karur, Tamil Nadu &nbsp;&middot;&nbsp; Footwear &amp; Travel Luggage Showroom</span>
+      <span class="announcement-divider" aria-hidden="true">|</span>
+      <span class="announcement-note">Preview catalogue &mdash; sample products, prices &amp; contact details are editable placeholders</span>
+    </div>
+  </div>
+
+  <!-- Sticky Responsive Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="SAGAR FOOTWEAR &amp; LUGGAGES Home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">
+          <span class="brand-name">SAGAR</span>
+          <span class="brand-sub">Footwear &amp; Luggages</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#collection" class="nav-link" data-filter-link="men">Men's</a>
+        <a href="#collection" class="nav-link" data-filter-link="women">Women's</a>
+        <a href="#collection" class="nav-link" data-filter-link="kids">Kids</a>
+        <a href="#collection" class="nav-link" data-filter-link="sports">Sports Shoes</a>
+        <a href="#collection" class="nav-link" data-filter-link="luggage">Luggage</a>
+        <a href="#collection" class="nav-link" data-sort-link="new">New Arrivals</a>
+        <a href="#location" class="nav-link" data-nav="location">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Search products" aria-haspopup="dialog" aria-controls="searchOverlay">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"></circle>
+            <line x1="21" y1="21" x2="16.4" y2="16.4"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" aria-label="Open wishlist" aria-haspopup="dialog" aria-controls="wishlistDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-badge" id="wishlistBadge" hidden>0</span>
+        </button>
+
+        <button type="button" class="icon-btn bag-btn" id="openBagBtn" aria-label="Open enquiry bag" aria-haspopup="dialog" aria-controls="bagDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="action-badge" id="bagBadge" hidden>0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="home" aria-label="Hero showcase">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Jawahar Bazaar, Karur &mdash; Showroom</p>
+          <h1 class="hero-title">
+            STEP INTO<br>
+            YOUR <span class="hero-serif">Style.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Discover footwear that brings together comfort, confidence and everyday fashion.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#collection" class="btn btn-primary" data-scroll-filter="all">Explore Collection</a>
+            <a href="#collection" class="btn btn-outline" data-scroll-sort="new">View New Arrivals</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Categories</span>
+              <span class="hero-meta-value">Footwear &amp; Luggage</span>
+            </div>
+            <div class="hero-meta-sep" aria-hidden="true"></div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">For</span>
+              <span class="hero-meta-value">Men, Women &amp; Kids</span>
+            </div>
+            <div class="hero-meta-sep" aria-hidden="true"></div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Visit Us</span>
+              <span class="hero-meta-value">Jawahar Bazaar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-backdrop-word" aria-hidden="true">SAGAR</div>
+          <div class="hero-pedestal-ring" aria-hidden="true"></div>
+          <figure class="hero-image-frame">
+            <img src="hero-sneaker.jpg" alt="Classic minimalist white and light grey leather sports sneaker" class="hero-product-img" id="heroProductImg">
+          </figure>
+          <div class="hero-floating-tag">
+            <span class="tag-index">Featured Preview</span>
+            <span class="tag-title">Classic Sports Sneakers</span>
+            <a href="#showcase" class="tag-link">Inspect in Showcase &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue-line"></span>
+        <span class="scroll-cue-label">Scroll</span>
+      </div>
+    </section>
+
+    <!-- 2. PREMIUM PRODUCT SHOWCASE (AERO-DRIFT INSPIRED) -->
+    <section class="showcase-section" id="showcase" aria-labelledby="showcaseHeading">
+      <div class="showcase-surface" id="showcaseSurface">
+        <div class="container showcase-container">
+          <div class="showcase-header reveal">
+            <div>
+              <p class="eyebrow">Signature Showcase</p>
+              <h2 id="showcaseHeading" class="section-title-sm">Interactive Product Selector</h2>
+            </div>
+            <div class="showcase-counter" aria-live="polite">
+              <span id="showcaseCurrentNum">01</span>
+              <span class="counter-sep">/</span>
+              <span id="showcaseTotalNum">05</span>
+            </div>
+          </div>
+
+          <div class="showcase-stage">
+            <!-- Giant Typography Behind Product -->
+            <div class="showcase-backdrop-text" id="showcaseBackdropText" aria-hidden="true">CLASSIC</div>
+
+            <!-- Left Info Column -->
+            <div class="showcase-info-left">
+              <div class="showcase-meta-row">
+                <span class="showcase-number" id="showcaseItemCode">01</span>
+                <span class="showcase-category" id="showcaseCategory">Men's Footwear</span>
+              </div>
+              <h3 class="showcase-product-title" id="showcaseTitle">Classic Sports Sneakers</h3>
+              <p class="showcase-description" id="showcaseDescription">
+                Clean everyday sneaker crafted for balanced comfort and effortless versatility across casual and active days.
+              </p>
+              <div class="showcase-price-block">
+                <span class="showcase-price" id="showcasePrice">&#8377; 1,999</span>
+                <span class="price-note">Sample editable price &bull; In-store quote</span>
+              </div>
+            </div>
+
+            <!-- Centre Floating Product Stage -->
+            <div class="showcase-media-center">
+              <button type="button" class="stage-arrow stage-arrow-prev" id="showcasePrevBtn" aria-label="Previous showcase product">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+
+              <div class="showcase-image-wrap" id="showcaseImageWrap">
+                <img src="hero-sneaker.jpg" alt="Classic Sports Sneakers" class="showcase-main-img" id="showcaseMainImg">
+                <div class="showcase-floor-shadow" aria-hidden="true"></div>
+              </div>
+
+              <button type="button" class="stage-arrow stage-arrow-next" id="showcaseNextBtn" aria-label="Next showcase product">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Right Controls Column -->
+            <div class="showcase-controls-right">
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span class="control-label">Colour</span>
+                  <span class="control-selected" id="showcaseSelectedColour">Ivory White</span>
+                </div>
+                <div class="colour-swatches" id="showcaseColours" role="radiogroup" aria-label="Select colour"></div>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label-row">
+                  <span class="control-label">Size (UK / India)</span>
+                  <span class="control-selected" id="showcaseSelectedSize">Select size</span>
+                </div>
+                <div class="size-grid" id="showcaseSizes" role="radiogroup" aria-label="Select size"></div>
+              </div>
+
+              <div class="showcase-actions">
+                <button type="button" class="btn btn-primary btn-full" id="showcaseAddBagBtn">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                  </svg>
+                  Add to Enquiry Bag
+                </button>
+                <div class="showcase-secondary-actions">
+                  <button type="button" class="btn btn-whatsapp" id="showcaseWhatsAppBtn">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    WhatsApp Enquiry
+                  </button>
+                  <button type="button" class="btn-icon-square" id="showcaseWishlistBtn" aria-label="Save to wishlist" aria-pressed="false">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circular Product Thumbnails -->
+          <div class="showcase-thumbnails-wrap">
+            <div class="showcase-thumbnails" id="showcaseThumbnails" role="tablist" aria-label="Select featured product"></div>
+            <p class="showcase-hint">Select a thumbnail or use arrow keys to switch products &bull; Placeholder demo details</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SHOP BY CATEGORY -->
+    <section class="categories-section section-padding" id="categories" aria-labelledby="categoriesHeading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Curated Departments</p>
+            <h2 id="categoriesHeading" class="section-title">Shop by Category</h2>
+          </div>
+          <p class="section-lead">From daily comfort and athletic silhouettes to formal classics and travel luggage under one roof.</p>
+        </div>
+
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. PRODUCT COLLECTION (FILTER, SEARCH, SORT) -->
+    <section class="collection-section section-padding" id="collection" aria-labelledby="collectionHeading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Editable Sample Catalogue</p>
+            <h2 id="collectionHeading" class="section-title">The Collection</h2>
+          </div>
+          <p class="sample-disclaimer">
+            <span class="disclaimer-dot" aria-hidden="true"></span>
+            Sample content &mdash; product names, prices, sizes, and availability shown below are editable placeholders until store inventory is supplied.
+          </p>
+        </div>
+
+        <!-- Toolbar: Filter Chips + Search & Sort -->
+        <div class="collection-toolbar">
+          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter by category">
+            <button type="button" class="filter-chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-chip" data-filter="men" role="tab" aria-selected="false">Men</button>
+            <button type="button" class="filter-chip" data-filter="women" role="tab" aria-selected="false">Women</button>
+            <button type="button" class="filter-chip" data-filter="kids" role="tab" aria-selected="false">Kids</button>
+            <button type="button" class="filter-chip" data-filter="sports" role="tab" aria-selected="false">Sports</button>
+            <button type="button" class="filter-chip" data-filter="casual" role="tab" aria-selected="false">Casual</button>
+            <button type="button" class="filter-chip" data-filter="sandals" role="tab" aria-selected="false">Sandals</button>
+            <button type="button" class="filter-chip" data-filter="luggage" role="tab" aria-selected="false">Luggage</button>
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="inline-search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7.5"></circle>
+                <line x1="21" y1="21" x2="16.4" y2="16.4"></line>
+              </svg>
+              <input type="search" id="inlineSearchInput" placeholder="Search styles..." aria-label="Search collection">
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sortSelect" class="sr-only">Sort products</label>
+              <select id="sortSelect" class="sort-select" aria-label="Sort products">
+                <option value="featured">Sort: Featured</option>
+                <option value="new">Sort: New Arrivals</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="collection-status-bar">
+          <span id="resultsCount" class="results-count" aria-live="polite">Showing 12 sample items</span>
+          <button type="button" class="clear-filters-btn" id="clearFiltersBtn" hidden>Reset filters</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p class="empty-state-title">No matching styles found</p>
+          <p class="empty-state-text">Try adjusting your category filter or search term to explore the sample catalogue.</p>
+          <button type="button" class="btn btn-outline" id="emptyResetBtn">View All Styles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SPECIAL EDITORIAL COLLECTION SECTION -->
+    <section class="editorial-section" aria-labelledby="editorialHeading">
+      <div class="container editorial-grid reveal">
+        <div class="editorial-content">
+          <p class="eyebrow eyebrow-light">Everyday Showroom Edit</p>
+          <h2 id="editorialHeading" class="editorial-title">
+            FIND YOUR<br>
+            PERFECT <span class="editorial-serif">Pair.</span>
+          </h2>
+          <p class="editorial-text">
+            Everyday essentials. Sporty favourites. Timeless comfort.
+          </p>
+          <a href="#collection" class="btn btn-gold" data-scroll-filter="all">Explore Collection</a>
+        </div>
+        <div class="editorial-visual">
+          <div class="editorial-backdrop-word" aria-hidden="true">COMFORT</div>
+          <img src="mens-loafer.jpg" alt="Cognac suede loafer" class="editorial-img editorial-img-primary">
+          <img src="womens-heel.jpg" alt="Champagne ivory block-heel sandal" class="editorial-img editorial-img-secondary">
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHY SHOP AT SAGAR -->
+    <section class="benefits-section section-padding" id="why-sagar" aria-labelledby="benefitsHeading">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">The Showroom Experience</p>
+            <h2 id="benefitsHeading" class="section-title">Why Shop at Sagar</h2>
+          </div>
+          <p class="section-lead">Built for families and travellers in Karur looking to compare fit, finish, and utility in person.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal">
+            <span class="benefit-num">01</span>
+            <h3 class="benefit-title">Wide Footwear Selection</h3>
+            <p class="benefit-desc">Explore everyday staples, sports silhouettes, casual styles, and formal essentials in one showroom.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <span class="benefit-num">02</span>
+            <h3 class="benefit-title">Options for Every Age</h3>
+            <p class="benefit-desc">Dedicated footwear ranges for men, women, and kids so the whole family can shop together.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <span class="benefit-num">03</span>
+            <h3 class="benefit-title">Everyday &amp; Occasion Wear</h3>
+            <p class="benefit-desc">Find comfortable daily sandals and slippers alongside polished footwear for work and celebrations.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <span class="benefit-num">04</span>
+            <h3 class="benefit-title">Footwear &amp; Luggage Together</h3>
+            <p class="benefit-desc">Browse travel bags, cabin trolleys, and weekenders right next to your travel footwear choices.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <span class="benefit-num">05</span>
+            <h3 class="benefit-title">In-Store Shopping Experience</h3>
+            <p class="benefit-desc">Try sizes directly, check comfort firsthand, and get straightforward help at Jawahar Bazaar, Karur.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. STORE LOCATION SECTION -->
+    <section class="location-section section-padding" id="location" aria-labelledby="locationHeading">
+      <div class="container">
+        <div class="location-card reveal">
+          <div class="location-details">
+            <p class="eyebrow">Jawahar Bazaar, Karur</p>
+            <h2 id="locationHeading" class="section-title">Visit Our Store</h2>
+            <p class="location-store-name">SAGAR FOOTWEAR &amp; LUGGAGES</p>
+
+            <div class="info-list">
+              <div class="info-row">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Address</span>
+                  <p class="info-value">Jawahar Bazaar, Karur,<br>Tamil Nadu, India</p>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Phone / WhatsApp <span class="placeholder-tag">Placeholder</span></span>
+                  <p class="info-value" id="storePhoneDisplay">+91 XXXXX XXXXX</p>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="info-label">Opening Hours <span class="placeholder-tag">Placeholder</span></span>
+                  <p class="info-value" id="storeHoursDisplay">Update store opening hours in data.js</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Jawahar+Bazaar,+Karur,+Tamil+Nadu,+India" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Get Directions
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-outline" id="generalWhatsAppBtn">WhatsApp Store Enquiry</button>
+            </div>
+          </div>
+
+          <div class="location-map-wrap">
+            <div class="map-fallback" aria-hidden="true">
+              <span class="map-fallback-pin">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <span class="map-fallback-title">Jawahar Bazaar, Karur</span>
+              <span class="map-fallback-sub">Tamil Nadu, India</span>
+            </div>
+            <iframe
+              title="Map showing Jawahar Bazaar, Karur, Tamil Nadu, India"
+              src="https://www.google.com/maps?q=Jawahar+Bazaar,+Karur,+Tamil+Nadu,+India&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo brand-logo-light">
+            <span class="brand-mark" aria-hidden="true">S</span>
+            <span class="brand-text">
+              <span class="brand-name">SAGAR</span>
+              <span class="brand-sub">Footwear &amp; Luggages</span>
+            </span>
+          </div>
+          <p class="footer-tagline">
+            Footwear and travel luggage retail showroom in Jawahar Bazaar, Karur, Tamil Nadu, India.
+          </p>
+          <p class="footer-note">
+            Demo website featuring editable sample product placeholders until official store inventory and contact details are provided.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#showcase">Featured Showcase</a></li>
+            <li><a href="#categories">Shop by Category</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#why-sagar">Why Sagar</a></li>
+            <li><a href="#location">Visit Our Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links">
+            <li><a href="#collection" data-footer-filter="men">Men's Footwear</a></li>
+            <li><a href="#collection" data-footer-filter="women">Women's Footwear</a></li>
+            <li><a href="#collection" data-footer-filter="kids">Kids Footwear</a></li>
+            <li><a href="#collection" data-footer-filter="sports">Sports Shoes</a></li>
+            <li><a href="#collection" data-footer-filter="casual">Casual Shoes</a></li>
+            <li><a href="#collection" data-footer-filter="sandals">Sandals &amp; Slippers</a></li>
+            <li><a href="#collection" data-footer-filter="luggage">Luggage &amp; Travel Bags</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Store &amp; Contact</h3>
+          <p class="footer-contact-text">
+            SAGAR FOOTWEAR &amp; LUGGAGES<br>
+            Jawahar Bazaar, Karur,<br>
+            Tamil Nadu, India
+          </p>
+          <p class="footer-contact-text muted">
+            Phone: +91 XXXXX XXXXX (Placeholder)<br>
+            Hours: Update store hours
+          </p>
+          <a href="#location" class="footer-social-link" id="instagramLinkPlaceholder" aria-label="Instagram link placeholder">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            Instagram (Placeholder Link)
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="copyrightYear">2026</span> SAGAR FOOTWEAR &amp; LUGGAGES. All rights reserved.</p>
+        <p>Jawahar Bazaar, Karur, Tamil Nadu, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="drawer-backdrop" id="mobileDrawerBackdrop" hidden></div>
+  <aside class="drawer drawer-left" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+    <div class="drawer-header">
+      <span class="drawer-title">Menu</span>
+      <button type="button" class="icon-btn" id="closeMobileDrawerBtn" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-list" aria-label="Mobile menu">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#collection" class="mobile-nav-link" data-filter-link="men">Men's</a>
+      <a href="#collection" class="mobile-nav-link" data-filter-link="women">Women's</a>
+      <a href="#collection" class="mobile-nav-link" data-filter-link="kids">Kids</a>
+      <a href="#collection" class="mobile-nav-link" data-filter-link="sports">Sports Shoes</a>
+      <a href="#collection" class="mobile-nav-link" data-filter-link="casual">Casual Shoes</a>
+      <a href="#collection" class="mobile-nav-link" data-filter-link="sandals">Sandals &amp; Slippers</a>
+      <a href="#collection" class="mobile-nav-link" data-filter-link="luggage">Luggage &amp; Travel Bags</a>
+      <a href="#collection" class="mobile-nav-link" data-sort-link="new">New Arrivals</a>
+      <a href="#location" class="mobile-nav-link">Contact &amp; Location</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <p>Jawahar Bazaar, Karur, Tamil Nadu</p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Jawahar+Bazaar,+Karur,+Tamil+Nadu,+India" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Get Directions</a>
+    </div>
+  </aside>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="modal-backdrop" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search products" hidden>
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <line x1="21" y1="21" x2="16.4" y2="16.4"></line>
+        </svg>
+        <input type="search" id="globalSearchInput" placeholder="Search footwear, sneakers, sandals, luggage..." aria-label="Search products">
+        <button type="button" class="icon-btn" id="closeSearchBtn" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-quick-tags">
+        <span>Popular searches:</span>
+        <button type="button" class="quick-tag" data-quick-search="Sneakers">Sneakers</button>
+        <button type="button" class="quick-tag" data-quick-search="Loafer">Loafer</button>
+        <button type="button" class="quick-tag" data-quick-search="Sandals">Sandals</button>
+        <button type="button" class="quick-tag" data-quick-search="Luggage">Luggage</button>
+      </div>
+      <div class="search-results-list" id="globalSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle" hidden>
+    <div class="product-modal-card">
+      <button type="button" class="modal-close-btn" id="closeProductModalBtn" aria-label="Close product details">&times;</button>
+      <div class="product-modal-grid">
+        <div class="product-modal-media" id="modalMediaWrap"></div>
+        <div class="product-modal-body">
+          <div class="modal-meta-row">
+            <span class="modal-category" id="modalCategory">Men's Footwear</span>
+            <span class="modal-sample-pill">Editable Sample</span>
+          </div>
+          <h3 id="modalProductTitle" class="modal-title">Product Name</h3>
+          <p class="modal-price" id="modalPrice">&#8377; 1,999</p>
+          <p class="modal-desc" id="modalDescription"></p>
+
+          <div class="control-group">
+            <div class="control-label-row">
+              <span class="control-label">Colour</span>
+              <span class="control-selected" id="modalSelectedColour"></span>
+            </div>
+            <div class="colour-swatches" id="modalColours"></div>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label-row">
+              <span class="control-label">Size</span>
+              <span class="control-selected" id="modalSelectedSize">Select size</span>
+            </div>
+            <div class="size-grid" id="modalSizes"></div>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary btn-full" id="modalAddBagBtn">Add to Enquiry Bag</button>
+            <div class="modal-secondary-row">
+              <button type="button" class="btn btn-whatsapp" id="modalWhatsAppBtn">WhatsApp Enquiry</button>
+              <button type="button" class="btn-icon-square" id="modalWishlistBtn" aria-label="Toggle wishlist" aria-pressed="false">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <p class="modal-footnote">No online payment required. Confirm live price, size, and availability via WhatsApp or visit Jawahar Bazaar, Karur.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WISHLIST DRAWER -->
+  <div class="drawer-backdrop" id="sideDrawerBackdrop" hidden></div>
+  <aside class="drawer drawer-right" id="wishlistDrawer" role="dialog" aria-modal="true" aria-label="Wishlist" hidden>
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-title">Wishlist</span>
+        <span class="drawer-subtitle" id="wishlistDrawerCount">0 saved items</span>
+      </div>
+      <button type="button" class="icon-btn" id="closeWishlistBtn" aria-label="Close wishlist">&times;</button>
+    </div>
+    <div class="drawer-body" id="wishlistBody"></div>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-whatsapp btn-full" id="wishlistWhatsAppBtn">Enquire About Saved Items</button>
+    </div>
+  </aside>
+
+  <!-- ENQUIRY BAG DRAWER (No fake checkout!) -->
+  <aside class="drawer drawer-right" id="bagDrawer" role="dialog" aria-modal="true" aria-label="Enquiry bag" hidden>
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-title">Enquiry Bag</span>
+        <span class="drawer-subtitle" id="bagDrawerCount">0 items ready</span>
+      </div>
+      <button type="button" class="icon-btn" id="closeBagBtn" aria-label="Close enquiry bag">&times;</button>
+    </div>
+    <div class="drawer-body" id="bagBody"></div>
+    <div class="drawer-footer">
+      <div class="bag-summary-row">
+        <span>Sample Estimated Total</span>
+        <strong id="bagTotalAmount">&#8377; 0</strong>
+      </div>
+      <p class="bag-disclaimer">Final price and stock are confirmed in-store or over WhatsApp. No online payment is taken here.</p>
+      <button type="button" class="btn btn-whatsapp btn-full" id="bagWhatsAppBtn">Send Enquiry via WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- WHATSAPP ENQUIRY PREVIEW MODAL (Clean preview when store phone is placeholder) -->
+  <div class="modal-backdrop" id="whatsappModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitle" hidden>
+    <div class="wa-modal-card">
+      <button type="button" class="modal-close-btn" id="closeWaModalBtn" aria-label="Close WhatsApp preview">&times;</button>
+      <p class="eyebrow">WhatsApp Enquiry</p>
+      <h3 id="waModalTitle" class="modal-title">Ready to Message the Store</h3>
+      <p class="wa-modal-note">
+        The store WhatsApp number is currently a placeholder (<code>+91 XXXXX XXXXX</code>). Once updated in <code>data.js</code>, this button opens WhatsApp directly with your message.
+      </p>
+      <label for="waMessagePreview" class="control-label">Message Preview</label>
+      <textarea id="waMessagePreview" class="wa-textarea" rows="6" readonly></textarea>
+      <div class="wa-modal-actions">
+        <button type="button" class="btn btn-primary" id="copyWaMessageBtn">Copy Message</button>
+        <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="openWaExternalBtn">Open WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
